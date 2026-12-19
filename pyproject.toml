@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ti84-calculator-online"
+version = "0.1.0"
+description = "Command-line shortcut and practice topics for a free TI 84 Calculator Online for graphing, algebra, statistics, and matrices."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+  { name = "TI84 Calculator Online contributors" }
+]
+keywords = ["ti 84", "ti84", "calculator", "graphing calculator", "ti 84 calculator online", "algebra", "statistics", "matrices", "math", "education"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Education",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Education",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Utilities"
+]
+
+[project.urls]
+Homepage = "https://ti84calculatonline.com/"
+"Free TI 84 tool" = "https://ti84calculatonline.com/"
+
+[project.scripts]
+ti84-calculator-online = "ti84_calculator_online_cli:main"
+
+[tool.setuptools]
+py-modules = ["ti84_calculator_online_cli"]
